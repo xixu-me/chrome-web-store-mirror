@@ -2,7 +2,7 @@
   "author": "xixu-me",
   "devDependencies": {
     "eslint": "^10.15.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "vitest": "^5.1.2",
     "wrangler": "^4.170.0",
     "brace-expansion": "^5.0.12",
